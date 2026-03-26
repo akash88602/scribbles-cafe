@@ -1,0 +1,102 @@
+[
+  {
+    "id": 1,
+    "cover": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+    "title": "Exploring the Beauty of Nature",
+    "author": "John Smith",
+    "authorImg": "https://randomuser.me/api/portraits/men/11.jpg",
+    "postDate": "2025-02-10",
+    "readingTime": "5 min read",
+    "hashtag": "#nature"
+  },
+  {
+    "id": 2,
+    "cover": "https://images.unsplash.com/photo-1498050108023-c5249f4df085",
+    "title": "Getting Started with Web Development",
+    "author": "Sarah Johnson",
+    "authorImg": "https://randomuser.me/api/portraits/women/12.jpg",
+    "postDate": "2025-02-12",
+    "readingTime": "7 min read",
+    "hashtag": "#webdev"
+  },
+  {
+    "id": 3,
+    "cover": "https://images.unsplash.com/photo-1518770660439-4636190af475",
+    "title": "The Future of Technology",
+    "author": "David Lee",
+    "authorImg": "https://randomuser.me/api/portraits/men/13.jpg",
+    "postDate": "2025-02-14",
+    "readingTime": "6 min read",
+    "hashtag": "#technology"
+  },
+  {
+    "id": 4,
+    "cover": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee",
+    "title": "Travel Guide for Beginners",
+    "author": "Emily Davis",
+    "authorImg": "https://randomuser.me/api/portraits/women/14.jpg",
+    "postDate": "2025-02-16",
+    "readingTime": "4 min read",
+    "hashtag": "#travel"
+  },
+  {
+    "id": 5,
+    "cover": "https://images.unsplash.com/photo-1504674900247-0877df9cc836",
+    "title": "Healthy Food for a Better Life",
+    "author": "Michael Brown",
+    "authorImg": "https://randomuser.me/api/portraits/men/15.jpg",
+    "postDate": "2025-02-18",
+    "readingTime": "5 min read",
+    "hashtag": "#health"
+  },
+  {
+    "id": 6,
+    "cover": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+    "title": "Mastering JavaScript Basics",
+    "author": "Chris Wilson",
+    "authorImg": "https://randomuser.me/api/portraits/men/16.jpg",
+    "postDate": "2025-02-20",
+    "readingTime": "8 min read",
+    "hashtag": "#javascript"
+  },
+  {
+    "id": 7,
+    "cover": "https://images.unsplash.com/photo-1492724441997-5dc865305da7",
+    "title": "Work From Home Productivity Tips",
+    "author": "Anna Taylor",
+    "authorImg": "https://randomuser.me/api/portraits/women/17.jpg",
+    "postDate": "2025-02-22",
+    "readingTime": "6 min read",
+    "hashtag": "#productivity"
+  },
+  {
+    "id": 8,
+    "cover": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d",
+    "title": "Design Trends in 2025",
+    "author": "Robert White",
+    "authorImg": "https://randomuser.me/api/portraits/men/18.jpg",
+    "postDate": "2025-02-24",
+    "readingTime": "5 min read",
+    "hashtag": "#design"
+  },
+  {
+    "id": 9,
+    "cover": "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4",
+    "title": "Startup Business Ideas",
+    "author": "Sophia Martinez",
+    "authorImg": "https://randomuser.me/api/portraits/women/19.jpg",
+    "postDate": "2025-02-26",
+    "readingTime": "7 min read",
+    "hashtag": "#business"
+  },
+  {
+    "id": 10,
+    "cover": "https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d",
+    "title": "Learning Programming Fast",
+    "author": "Daniel Anderson",
+    "authorImg": "https://randomuser.me/api/portraits/men/20.jpg",
+    "postDate": "2025-02-28",
+    "readingTime": "9 min read",
+    "hashtag": "#programming"
+  }
+]
